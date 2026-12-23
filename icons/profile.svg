@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="1100" height="280" viewBox="0 0 1100 280">
+  <title>Zedan Mohamed — Full-stack and AI engineer in Cairo, Egypt</title>
+  <defs>
+    <linearGradient id="fade"><stop offset=".75" stop-color="#0d1424"/><stop offset="1" stop-color="#0d1424" stop-opacity="0"/></linearGradient>
+    <radialGradient id="sky" cx="79%" cy="45%" r="62%">
+      <stop stop-color="#203656"/>
+      <stop offset="1" stop-color="#0d1424"/>
+    </radialGradient>
+    <linearGradient id="face" x2="1" y2="1">
+      <stop stop-color="#b2ffe5"/>
+      <stop offset=".55" stop-color="#50ecd3"/>
+      <stop offset="1" stop-color="#52b9ee"/>
+    </linearGradient>
+    <linearGradient id="edge">
+      <stop stop-color="#4467b3"/>
+      <stop offset=".5" stop-color="#9197ff"/>
+      <stop offset="1" stop-color="#4c79ca"/>
+    </linearGradient>
+    <pattern id="grid" width="22" height="22" patternUnits="userSpaceOnUse">
+      <circle cx="11" cy="11" r="1.25" fill="#9abfff" opacity=".23"/>
+    </pattern>
+    <clipPath id="frame"><rect width="1100" height="280" rx="24"/></clipPath>
+    <path id="tile" d="M-110-7 -13-55 Q0-61 13-55 L110-7 Q124 0 110 7 L13 55 Q0 61-13 55 L-110 7 Q-124 0-110-7Z"/>
+    <g id="server" stroke="url(#edge)" stroke-width="2">
+      <path d="M-117 0v15q0 4 7 7l97 48q13 6 26 0l97-48q7-3 7-7V0" fill="#121c40"/>
+      <use xlink:href="#tile" fill="#273865"/>
+      <path d="m-92 24 6 3m6 3 6 3m6 3 6 3" stroke="#85ffe4" stroke-width="4" stroke-linecap="round"/>
+    </g>
+    <g id="traces" fill="none" stroke="#5d82c1" stroke-width="2">
+      <path d="M-50 37h-70l-59-30h-81M-80 62h-63l-86 43h-76M-55 145h-65l-74 37h-50M-45 166h-57l-100 50h-97M-40 83h-87l-85 43h-30"/>
+      <g fill="#0f2036" stroke="#71dfde">
+        <circle cx="-179" cy="7" r="4"/><circle cx="-229" cy="105" r="4"/>
+        <circle cx="-194" cy="182" r="4"/><circle cx="-127" cy="83" r="4"/>
+      </g>
+      <path d="M-191 86l-24 12M-159 194l-24 12" stroke="#88ffde" stroke-width="3" stroke-linecap="round"/>
+    </g>
+  </defs>
+  <g clip-path="url(#frame)">
+    <rect width="1100" height="280" fill="url(#sky)"/>
+    <rect x="572" width="528" height="280" fill="url(#grid)"/>
+    <g transform="translate(868 43)">
+      <use xlink:href="#traces"/>
+      <use xlink:href="#traces" transform="scale(-1 1)"/>
+      <use xlink:href="#server" y="133"/>
+      <use xlink:href="#server" y="86"/>
+      <use xlink:href="#server" y="39"/>
+      <use xlink:href="#tile" y="39" fill="url(#face)" stroke="#afffea" stroke-width="2"/>
+      <path d="M-39-34h78v17L-8 16h47v18h-78V17L8-16h-47Z" transform="translate(0 39) skewX(-14) scale(1 .82)" fill="#112c47"/>
+    </g>
+    <rect width="760" height="280" fill="url(#fade)"/>
+    <g font-family="Arial, Helvetica, sans-serif">
+      <text x="54" y="78" fill="#77f6d5" font-family="Menlo, Consolas, monospace" font-size="21" font-weight="bold">&gt;_ zedann<tspan fill="#acbdd6" font-weight="normal"> / Cairo, Egypt</tspan></text>
+      <text x="50" y="162" fill="#f3f7ff" font-size="76" font-weight="bold" letter-spacing="-3">Zedan Mohamed</text>
+      <text x="54" y="218" fill="#c6d6ee" font-size="32" letter-spacing="-.5">Full-stack Engineer <tspan fill="#77f6d5">&amp; AI Engineer</tspan></text>
+    </g>
+  </g>
+</svg>

@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="400" height="222" viewBox="0 0 400 222" font-family="Arial, Helvetica, sans-serif">
+  <title>System design — Microservices, domain-driven design (DDD), SOLID, Concurrency, Replication, Sharding, Failover, Load balancing</title>
+  <rect x="1" y="1" width="398" height="216" rx="16" stroke="#283955" fill="#101a2d"/>
+  <text x="20" y="32" font-weight="bold" font-size="18" fill="#f3f7ff">System design</text>
+  <text x="380" y="31" text-anchor="end" font-family="monospace" font-size="14" fill="#77f6d5">/ 06</text>
+  <path d="M20 46H380" stroke="#293958"/>
+  <g transform="translate(56 79) scale(0.2890625) translate(-64 -64)">
+    <g stroke="#6de7d0" stroke-width="9" stroke-linecap="round" stroke-linejoin="round" fill="none"><rect x="44" y="10" width="40" height="32" rx="6"/><rect x="8" y="83" width="40" height="32" rx="6"/><rect x="80" y="83" width="40" height="32" rx="6"/><path d="M64 42v20M28 83V62h72v21"/></g>
+  </g>
+  <text x="56" y="119" text-anchor="middle" fill="#d5e1f5" font-size="12.5">Microservices</text>
+  <g transform="translate(152 79) scale(0.2890625) translate(-64 -64)">
+    <g stroke="#b1a3ff" stroke-width="9" stroke-linecap="round" stroke-linejoin="round" fill="none"><path d="M64 8 112 35v57l-48 28-48-28V35ZM16 35l48 28 48-28M64 63v56M40 21l48 28v27"/></g>
+  </g>
+  <text x="152" y="119" text-anchor="middle" fill="#d5e1f5" font-size="12.5">DDD</text>
+  <g transform="translate(248 79) scale(0.2890625) translate(-64 -64)">
+    <g stroke="#ffc36e" stroke-width="9" stroke-linecap="round" stroke-linejoin="round" fill="none"><path d="M64 8 112 32 64 56 16 32ZM16 64l48 24 48-24M16 95l48 24 48-24"/></g>
+  </g>
+  <text x="248" y="119" text-anchor="middle" fill="#d5e1f5" font-size="12.5">SOLID</text>
+  <g transform="translate(344 79) scale(0.2890625) translate(-64 -64)">
+    <g stroke="#ff88af" stroke-width="9" stroke-linecap="round" stroke-linejoin="round" fill="none"><path d="M32 20v88M16 92l16 16 16-16m16-72v88M48 92l16 16 16-16m16-72v88M80 92l16 16 16-16"/></g>
+  </g>
+  <text x="344" y="119" text-anchor="middle" fill="#d5e1f5" font-size="12.5">Concurrency</text>
+  <g transform="translate(56 156) scale(0.2890625) translate(-64 -64)">
+    <g stroke="#65c7ff" stroke-width="9" stroke-linecap="round" stroke-linejoin="round" fill="none"><rect x="45" y="46" width="68" height="68" rx="12"/><path d="M25 82H16V15h67v10M62 67h34M62 88h34"/></g>
+  </g>
+  <text x="56" y="196" text-anchor="middle" fill="#d5e1f5" font-size="12.5">Replication</text>
+  <g transform="translate(152 156) scale(0.2890625) translate(-64 -64)">
+    <g stroke="#9d9aff" stroke-width="9" stroke-linecap="round" stroke-linejoin="round" fill="none"><rect x="10" y="16" width="26" height="96" rx="7"/><rect x="51" y="16" width="26" height="96" rx="7"/><rect x="92" y="16" width="26" height="96" rx="7"/></g>
+  </g>
+  <text x="152" y="196" text-anchor="middle" fill="#d5e1f5" font-size="12.5">Sharding</text>
+  <g transform="translate(248 156) scale(0.2890625) translate(-64 -64)">
+    <g stroke="#67efba" stroke-width="9" stroke-linecap="round" stroke-linejoin="round" fill="none"><path d="M109 51A46 46 0 0 0 28 34L14 50m0-31v31h31m-26 27a46 46 0 0 0 81 17l14-16m0 31V78H83"/></g>
+  </g>
+  <text x="248" y="196" text-anchor="middle" fill="#d5e1f5" font-size="12.5">Failover</text>
+  <g transform="translate(344 156) scale(0.2890625) translate(-64 -64)">
+    <g stroke="#fb9f76" stroke-width="9" stroke-linecap="round" stroke-linejoin="round" fill="none"><path d="M64 115V65Q64 39 36 39H11M30 20 11 39l19 19M64 65Q64 39 92 39h25M98 20l19 19-19 19"/></g>
+  </g>
+  <text x="344" y="196" text-anchor="middle" fill="#d5e1f5" font-size="12.5">Load balancing</text>
+</svg>
